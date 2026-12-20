@@ -1,0 +1,63 @@
+analysis,figure_row,label_in_figure,trial,year,arm,n_intervention,n_control,effect_size_d,ci_low,ci_high,se_from_ci,scan,source,note
+exercise,1,Wu 2017 (3),Wu,2017,"LI (low intensity), outcome A",11,12,-1.24,-2.57,0.08,0.676,CT,"Figure 1 (forest plot, row 1); n and scan from Table 1A","Supplement S1B: arms (3),(4) are the LI arm; two effects per arm, outcome not named"
+exercise,2,Coker 2009a (E),Coker,2009,AE (aerobic exercise),9,8,-1.19,-2.27,-0.12,0.5485,CT,"Figure 1 (forest plot, row 2); n and scan from Table 1A",
+exercise,3,Abdelbasset 2020 (1),Abdelbasset,2019/2020,HIIT,16,16,-1.13,-1.89,-0.37,0.3878,MRI,"Figure 1 (forest plot, row 3); n and scan from Table 1A",
+exercise,4,Blond 2019 (3),Blond,2019,"VIG (vigorous), outcome A",17,12,-0.99,-2.1,0.11,0.5638,MRI,"Figure 1 (forest plot, row 4); n and scan from Table 1A","Supplement S1B: arms (3),(4) are VIG; two effects per arm; Table 1 n are footnoted"
+exercise,5,Nordby 2012 (E),Nordby,2012,AE,12,12,-0.89,-1.74,-0.03,0.4362,MRI,"Figure 1 (forest plot, row 5); n and scan from Table 1A",
+exercise,6,Ross 2000 (E),Ross,2000,AE,16,8,-0.84,-1.74,0.06,0.4592,MRI,"Figure 1 (forest plot, row 6); n and scan from Table 1A",
+exercise,7,Reichkendler 2013 (1),Reichkendler,2013,HV (high volume),14,9,-0.73,-1.61,0.15,0.449,MRI,"Figure 1 (forest plot, row 7); n and scan from Table 1A",
+exercise,8,Ross 2004,Ross,2004,AE,17,10,-0.69,-1.51,0.12,0.4158,MRI,"Figure 1 (forest plot, row 8); n and scan from Table 1A",women
+exercise,9,Abdelbasset 2020 (2),Abdelbasset,2019/2020,MICT,15,16,-0.61,-1.34,0.12,0.3725,MRI,"Figure 1 (forest plot, row 9); n and scan from Table 1A",
+exercise,10,Reichkendler 2013 (2),Reichkendler,2013,MV (moderate volume),13,9,-0.53,-1.41,0.35,0.449,MRI,"Figure 1 (forest plot, row 10); n and scan from Table 1A",
+exercise,11,Blond 2019 (1),Blond,2019,"MOD (moderate), outcome A",23,12,-0.5,-1.54,0.53,0.5281,MRI,"Figure 1 (forest plot, row 11); n and scan from Table 1A","arms (1),(2) are MOD"
+exercise,12,Wu 2017 (1),Wu,2017,"HI (high intensity), outcome A",14,12,-0.49,-1.69,0.7,0.6097,CT,"Figure 1 (forest plot, row 12); n and scan from Table 1A","arms (1),(2) are HI"
+exercise,13,Zhang 2015,Zhang,2015,HIIT or MICT (figure doesn't say which),12,11,-0.49,-1.33,0.36,0.4311,CT,"Figure 1 (forest plot, row 13); n and scan from Table 1A",two unlabelled rows; both arms have n=12
+exercise,14,Cho 2011 (2),Cho,2011,LI,13,10,-0.43,-1.28,0.41,0.4311,CT,"Figure 1 (forest plot, row 14); n and scan from Table 1A",
+exercise,15,Johnson 2009,Johnson,2009,AE,12,7,-0.39,-1.35,0.57,0.4898,MRI,"Figure 1 (forest plot, row 15); n and scan from Table 1A",
+exercise,16,Slentz 2005 (1),Slentz,2005,HIHV,42,47,-0.39,-0.81,0.04,0.2168,CT,"Figure 1 (forest plot, row 16); n and scan from Table 1A",
+exercise,17,Jung 2012 (1),Jung,2012,MOD,8,12,-0.38,-1.3,0.54,0.4694,CT,"Figure 1 (forest plot, row 17); n and scan from Table 1A",
+exercise,18,Hong 2014,Hong,2014,AE,10,10,-0.38,-1.28,0.52,0.4592,CT,"Figure 1 (forest plot, row 18); n and scan from Table 1A",
+exercise,19,Cowan 2018 (1),Cowan,2018,LILV,24,20,-0.35,-0.95,0.25,0.3061,MRI,"Figure 1 (forest plot, row 19); n and scan from Table 1A",
+exercise,20,Schmitz 2007,Schmitz,2007,RT (resistance),82,82,-0.35,-0.66,-0.04,0.1582,CT,"Figure 1 (forest plot, row 20); n and scan from Table 1A",
+exercise,21,Cowan 2018 (3),Cowan,2018,HIHV,40,20,-0.33,-0.9,0.24,0.2908,MRI,"Figure 1 (forest plot, row 21); n and scan from Table 1A",
+exercise,22,Blond 2019 (4),Blond,2019,"VIG, outcome B",17,12,-0.31,-1.44,0.82,0.5765,MRI,"Figure 1 (forest plot, row 22); n and scan from Table 1A",
+exercise,23,Keating 2015 (2),Keating,2015,LIHV,12,12,-0.3,-1.12,0.51,0.4158,MRI,"Figure 1 (forest plot, row 23); n and scan from Table 1A",
+exercise,24,Cowan 2018 (2),Cowan,2018,LIHV,31,20,-0.29,-0.85,0.28,0.2883,MRI,"Figure 1 (forest plot, row 24); n and scan from Table 1A",
+exercise,25,Zhang 2017 (1),Zhang,2017,HIIT,15,13,-0.27,-1.02,0.49,0.3852,CT,"Figure 1 (forest plot, row 25); n and scan from Table 1A",
+exercise,26,Shojaee-Moradie 2007,Shojaee-Moradie,2007,AE,10,7,-0.27,-1.26,0.72,0.5051,CT,"Figure 1 (forest plot, row 26); n and scan from Table 1A",
+exercise,27,Zhang 2017 (2),Zhang,2017,MICT,15,13,-0.26,-1.01,0.49,0.3827,CT,"Figure 1 (forest plot, row 27); n and scan from Table 1A",
+exercise,28,Zhang 2016 (2),Zhang,2016,VIG,73,74,-0.25,-0.57,0.08,0.1658,CT,"Figure 1 (forest plot, row 28); n and scan from Table 1A",
+exercise,29,Keating 2015 (1),Keating,2015,HILV,12,12,-0.21,-1.03,0.6,0.4158,MRI,"Figure 1 (forest plot, row 29); n and scan from Table 1A",
+exercise,30,Jung 2012 (2),Jung,2012,VIG,8,12,-0.17,-1.08,0.74,0.4643,CT,"Figure 1 (forest plot, row 30); n and scan from Table 1A",
+exercise,31,Slentz 2005 (2),Slentz,2005,HILV,46,47,-0.17,-0.57,0.24,0.2066,CT,"Figure 1 (forest plot, row 31); n and scan from Table 1A",
+exercise,32,Slentz 2005 (3),Slentz,2005,MILV,40,47,-0.16,-0.58,0.26,0.2143,CT,"Figure 1 (forest plot, row 32); n and scan from Table 1A",
+exercise,33,Saremi 2010,Saremi,2010,AE,11,10,-0.15,-1.02,0.72,0.4439,CT,"Figure 1 (forest plot, row 33); n and scan from Table 1A",
+exercise,34,Keating 2015 (3),Keating,2015,LILV,12,12,-0.14,-0.95,0.68,0.4158,MRI,"Figure 1 (forest plot, row 34); n and scan from Table 1A",
+exercise,35,Blond 2019 (2),Blond,2019,"MOD, outcome B",23,12,-0.14,-1.13,0.86,0.5077,MRI,"Figure 1 (forest plot, row 35); n and scan from Table 1A",
+exercise,36,Keating 2017,Keating,2017,RT,15,14,-0.13,-0.87,0.6,0.375,MRI,"Figure 1 (forest plot, row 36); n and scan from Table 1A",
+exercise,37,Cho 2011 (1),Cho,2011,HI,12,10,-0.13,-0.98,0.72,0.4337,CT,"Figure 1 (forest plot, row 37); n and scan from Table 1A",
+exercise,38,Zhang 2015,Zhang,2015,HIIT or MICT (figure doesn't say which),12,11,-0.12,-0.95,0.71,0.4235,CT,"Figure 1 (forest plot, row 38); n and scan from Table 1A",see row 13
+exercise,39,Lesser 2016,Lesser,2016,AE,23,26,-0.08,-0.65,0.48,0.2883,CT,"Figure 1 (forest plot, row 39); n and scan from Table 1A",
+exercise,40,Koo 2010,Koo,2010,AE,13,18,-0.04,-0.76,0.68,0.3674,CT,"Figure 1 (forest plot, row 40); n and scan from Table 1A",
+exercise,41,Irving 2008 (1),Irving,2008,HI,11,10,-0.03,-0.9,0.84,0.4439,CT,"Figure 1 (forest plot, row 41); n and scan from Table 1A",
+exercise,42,Irving 2008 (2),Irving,2008,LI,13,10,-0.02,-0.85,0.82,0.426,CT,"Figure 1 (forest plot, row 42); n and scan from Table 1A",
+exercise,43,Wu 2017 (2),Wu,2017,"HI, outcome B",14,12,0.08,-1.0,1.17,0.5536,CT,"Figure 1 (forest plot, row 43); n and scan from Table 1A",
+exercise,44,Wu 2017 (4),Wu,2017,"LI, outcome B",11,12,0.09,-1.14,1.32,0.6276,CT,"Figure 1 (forest plot, row 44); n and scan from Table 1A",
+exercise,45,Zhang 2016 (1),Zhang,2016,MOD,73,74,0.09,-0.23,0.41,0.1633,CT,"Figure 1 (forest plot, row 45); n and scan from Table 1A",
+exercise,46,Hallsworth 2015,Hallsworth,2015,HIIT,12,11,0.23,-0.6,1.06,0.4235,MRI,"Figure 1 (forest plot, row 46); n and scan from Table 1A",
+calorie_restriction,1,Lee 2018,Lee,2018,WL vs WM (weight maintenance) control,37,38,-1.25,-1.75,-0.75,0.2551,CT,"Figure 3 (forest plot, row 1); n and scan from Table 1B",
+calorie_restriction,2,Shutte 2022,Schutte,2022,LNCR or HNCR (figure doesn't say which),,27,-0.9,-1.44,-0.37,0.273,MRI,"Figure 3 (forest plot, row 2); n and scan from Table 1B",printed 'Shutte'; arms n=39 (LNCR) and 34 (HNCR)
+calorie_restriction,3,Coker 2009a,Coker,2009,CR,9,8,-0.81,-1.83,0.21,0.5204,CT,"Figure 3 (forest plot, row 3); n and scan from Table 1B",
+calorie_restriction,4,Shutte 2022,Schutte,2022,LNCR or HNCR (figure doesn't say which),,27,-0.78,-1.3,-0.27,0.2628,MRI,"Figure 3 (forest plot, row 4); n and scan from Table 1B",see row 2
+calorie_restriction,5,Ng 2007,Ng,2007,WL vs WM control,20,15,-0.74,-1.44,-0.04,0.3571,MRI,"Figure 3 (forest plot, row 5); n and scan from Table 1B",
+calorie_restriction,6,Ross 2000,Ross,2000,CR,14,8,-0.67,-1.58,0.24,0.4643,MRI,"Figure 3 (forest plot, row 6); n and scan from Table 1B",
+calorie_restriction,7,Ibanez 2010,Ibanez,2010,WL,12,9,-0.55,-1.45,0.35,0.4592,MRI,"Figure 3 (forest plot, row 7); n and scan from Table 1B",
+calorie_restriction,8,Brennan 2021,Brennan,2021,CR,21,20,-0.53,-1.15,0.1,0.3189,MRI,"Figure 3 (forest plot, row 8); n and scan from Table 1B",
+calorie_restriction,9,Larson-Meyer 2006,Larson-Meyer,2006,CR,12,11,-0.5,-1.34,0.35,0.4311,CT,"Figure 3 (forest plot, row 9); n and scan from Table 1B",
+calorie_restriction,10,Trepanowski 2018,Trepanowski,2018,CR,29,25,-0.46,-1.0,0.09,0.2781,MRI,"Figure 3 (forest plot, row 10); n and scan from Table 1B",
+calorie_restriction,11,Bouchonville 2014,Bouchonville,2014,CR,26,27,-0.42,-0.97,0.12,0.2781,MRI,"Figure 3 (forest plot, row 11); n and scan from Table 1B",
+calorie_restriction,12,Nordby 2012,Nordby,2012,CR,12,12,-0.37,-1.18,0.45,0.4158,MRI,"Figure 3 (forest plot, row 12); n and scan from Table 1B",
+calorie_restriction,13,Ross 2004,Ross,2004,WL,15,10,-0.35,-1.17,0.46,0.4158,MRI,"Figure 3 (forest plot, row 13); n and scan from Table 1B",women
+calorie_restriction,14,Kang 2018,Kang,2018,LCD (low-calorie diet),47,50,-0.33,-0.73,0.08,0.2066,CT,"Figure 3 (forest plot, row 14); n and scan from Table 1B",
+calorie_restriction,15,Schubel 2018,Schubel,2018,CR,48,49,-0.13,-0.53,0.27,0.2041,MRI,"Figure 3 (forest plot, row 15); n and scan from Table 1B",
+calorie_restriction,16,Koo 2010,Koo,2010,CR,19,18,-0.06,-0.71,0.59,0.3316,CT,"Figure 3 (forest plot, row 16); n and scan from Table 1B",

@@ -1,0 +1,6 @@
+# CDC raw data (re-download from cdc.gov) and local Python env
+raw_xpt/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
